@@ -118,7 +118,7 @@ const Navbar = () => (
     <div className="flex flex-col">
       <div className="text-2xl md:text-3xl font-bold tracking-widest uppercase leading-none">Lumi</div>
       <div className="text-[10px] md:text-xs font-mono text-[#ffddc1] uppercase tracking-widest mt-2 font-bold opacity-90 drop-shadow-md">
-        Product by Ocena Smart Solutions
+        Product by Ocena Smart Solution
       </div>
     </div>
     <div className="hidden md:flex gap-8 text-sm font-semibold tracking-wider font-mono">
