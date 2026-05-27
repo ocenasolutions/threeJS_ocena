@@ -398,7 +398,7 @@ function Footer() {
 
         <div className="flex flex-col md:flex-row items-center justify-between gap-6 pt-4">
           <div className="text-white/50 text-sm">
-            © {new Date().getFullYear()} Ocena Smart Solutions, Inc. All rights reserved.
+            © {new Date().getFullYear()} Ocena Smart Solution, Inc. All rights reserved.
           </div>
           <div className="flex items-center gap-6 text-white/50 text-sm">
             <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
