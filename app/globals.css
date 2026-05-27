@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  background: #050302;
+  color: #ede0cf;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: #050302;
+  scroll-behavior: auto;
+}
+
+body {
+  min-height: 100%;
+  margin: 0;
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at 52% -10%, rgba(184, 116, 72, 0.17), transparent 34rem),
+    radial-gradient(circle at 7% 38%, rgba(212, 168, 107, 0.08), transparent 30rem),
+    linear-gradient(180deg, #050302 0%, #0c0705 42%, #050302 100%);
+  color: #ede0cf;
+}
+
+body,
+button,
+a,
+.lenis,
+.lenis body {
+  cursor: none;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+::selection {
+  background: rgba(212, 168, 107, 0.32);
+  color: #fff8ec;
+}
+
+.film-grain {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  opacity: 0.18;
+  mix-blend-mode: soft-light;
+  background-image:
+    linear-gradient(115deg, rgba(255,255,255,0.06), rgba(255,255,255,0)),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");
+}
+
+.technical-grid {
+  background-image:
+    linear-gradient(rgba(237, 224, 207, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(237, 224, 207, 0.04) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+.dotted-ring {
+  background-image: radial-gradient(circle, rgba(237, 224, 207, 0.48) 1px, transparent 1.6px);
+  background-size: 12px 12px;
+  mask: radial-gradient(circle, transparent 58%, #000 59%, #000 61%, transparent 62%);
+}
+
+.hairline {
+  background: linear-gradient(90deg, transparent, rgba(237, 224, 207, 0.64), transparent);
+}
+
+@media (pointer: coarse) {
+  body,
+  button,
+  a,
+  .lenis,
+  .lenis body {
+    cursor: auto;
+  }
+}
