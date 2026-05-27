@@ -1,0 +1,6 @@
+{
+  "name": "Ocena Smart Solution",
+  "description": "A premium, fintech-style landing page for a stablecoin product by Ocena Smart Solution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
