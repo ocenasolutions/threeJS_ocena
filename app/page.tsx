@@ -1,5 +1,5 @@
-import OryzoFilm from "@/components/OryzoFilm";
+import OcenaSmartSolution from "@/components/OcenaSmartSolution";
 
 export default function Home() {
-  return <OryzoFilm />;
+  return <OcenaSmartSolution />;
 }

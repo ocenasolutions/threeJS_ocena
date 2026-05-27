@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Ocena AI Disc Film",
-  description: "A cinematic scroll-driven product film for an Ocena Smart Solutions AI disc."
+  title: "Ocena Smart Solution",
+  description: "Ocena Smart Solution website."
 };
 
 export default function RootLayout({

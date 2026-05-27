@@ -69,7 +69,7 @@ const finalPanels = [
   {
     eyebrow: "05 / TAGLINE",
     title: "Talk to intelligence. Do not chase it.",
-    copy: "Ocena Smart Solutions turns the AI interface into a calm physical object.",
+    copy: "Ocena Smart Solution turns the AI interface into a calm physical object.",
     side: "center",
     color: "#ede0cf",
     shadow: "rgba(237, 224, 207, 0.24)"
@@ -366,7 +366,7 @@ function SceneCopy({ progress }: { progress: number }) {
   );
 }
 
-export default function OryzoFilm() {
+export default function OcenaSmartSolution() {
   useLenis();
   const pointer = usePointer();
   const [progress, setProgress] = useState(0);
